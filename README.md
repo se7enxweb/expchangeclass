@@ -148,3 +148,5 @@ Editors get the policies with `./console exp:addchangeclasspolicies --apply`
 
 GNU General Public License v2.0 or later. Original work copyright (C) 2007
 Bartek Modzelewski.
+
+**Official status:** Officially Supported for Exponential 6.
