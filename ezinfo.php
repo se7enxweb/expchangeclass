@@ -16,7 +16,7 @@ class expchangeclassInfo
     public static function info()
     {
         return array( 'Name' => "Exponential Change Class",
-                      'Version' => "1.1.2",
+                      'Version' => "1.1.3",
                       'Official status' => "Supported",
                       'Copyright' => "Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.",
                       'License' => "GNU General Public License v2.0 (or any later version)",

@@ -16,6 +16,9 @@
         "php": ">=8.0",
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
+    "replace": {
+        "netgen/ezchangeclass": "self.version"
+    },
     "extra": {
         "exponential": { "status": "supported" },
         "exponential-extension-name": "expchangeclass",
