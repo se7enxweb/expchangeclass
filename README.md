@@ -4,7 +4,7 @@ Change an existing content object's content class, mapping each attribute of the
 old class onto one of the new. Works on one object from the administration
 interface, or on every object of a class from the command line.
 
-For Exponential Legacy / Exponential 6 on PHP 8.
+For Exponential Legacy / Exponential 6 on PHP 7.4 and PHP 8.0 to 8.6 (tested in CI on each).
 
 ## Why this fork exists
 

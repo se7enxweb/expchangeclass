@@ -13,7 +13,7 @@
     "homepage": "https://se7enx.com",
     "license": "GPL-2.0-or-later",
     "require": {
-        "php": ">=8.0",
+        "php": ">=7.4",
         "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
