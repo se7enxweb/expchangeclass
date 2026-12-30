@@ -150,3 +150,7 @@ GNU General Public License v2.0 or later. Original work copyright (C) 2007
 Bartek Modzelewski.
 
 **Official status:** Officially Supported for Exponential 6.
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
