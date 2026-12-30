@@ -145,3 +145,7 @@ first**, and try it on one object before a batch.
 
 GNU General Public License v2.0 or later. Original work copyright (C) 2007
 Bartek Modzelewski.
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
