@@ -98,7 +98,7 @@ class expChangeClassService
         }
         $locked = false;
         if ( method_exists( $object, 'stateIdentifierArray' ) )
-            $locked = in_array( 'ez_lock/locked', (array)$object->stateIdentifierArray(), true );
+            $locked = self::isLocked( (array)$object->stateIdentifierArray() );
 
         // what each source attribute holds now, per language (current version)
         $values = array();
@@ -155,6 +155,18 @@ class expChangeClassService
             'job' => $job,
             'can_edit' => (bool)$object->canEdit(),
         );
+    }
+
+    /**
+     * Whether one of the object states locks the object. The lock group is called ibexa_lock in a database that was
+     * set up by the platform.
+     *
+     * @param array $states group/state identifiers, as eZContentObject::stateIdentifierArray() returns them
+     * @return bool
+     */
+    public static function isLocked( array $states )
+    {
+        return (bool)array_intersect( array( 'ez_lock/locked', 'ibexa_lock/locked' ), $states );
     }
 
     /**

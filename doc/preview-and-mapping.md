@@ -22,7 +22,7 @@ restore point is discarded.
 The **Change the class** button stays disabled, and the reasons are listed at the top, when:
 
 - the object is of that class already, is in the trash, or is a user account;
-- the object is locked (object state `ez_lock/locked`);
+- the object is locked (object state `ez_lock/locked`, or `ibexa_lock/locked` in a database that the platform set up);
 - you may not edit it (`content/edit`), or your role does not allow this pair of classes (`changeclass/convert`);
 - a background content job works on its part of the tree;
 - a mapping names an attribute neither class has, or a pair of datatypes that cannot be converted;
